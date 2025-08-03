@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateComparisonBR.Api", "ExchangeRateComparisonBR.Api\ExchangeRateComparisonBR.Api.csproj", "{9F74E333-F006-4277-A7BB-5338409BB480}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateComparisonBR.Application", "ExchangeRateComparisonBR.Application\ExchangeRateComparisonBR.Application.csproj", "{8F166ADC-8831-4556-9E11-97741F76866D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateComparisonBR.Domain", "ExchangeRateComparisonBR.Domain\ExchangeRateComparisonBR.Domain.csproj", "{70CECD02-A2F3-45A0-B5AE-29D1C17ED610}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateComparisonBR.Infrastructure", "ExchangeRateComparisonBR.Infrastructure\ExchangeRateComparisonBR.Infrastructure.csproj", "{887CD0EE-7963-4339-B354-B78021606006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExchangeRateComparisonBR.Test", "ExchangeRateComparisonBR.Test\ExchangeRateComparisonBR.Test.csproj", "{C67DFD3A-9C74-4621-9711-27C37F4FD821}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F74E333-F006-4277-A7BB-5338409BB480}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F74E333-F006-4277-A7BB-5338409BB480}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F74E333-F006-4277-A7BB-5338409BB480}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F74E333-F006-4277-A7BB-5338409BB480}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F166ADC-8831-4556-9E11-97741F76866D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F166ADC-8831-4556-9E11-97741F76866D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F166ADC-8831-4556-9E11-97741F76866D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F166ADC-8831-4556-9E11-97741F76866D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70CECD02-A2F3-45A0-B5AE-29D1C17ED610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70CECD02-A2F3-45A0-B5AE-29D1C17ED610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70CECD02-A2F3-45A0-B5AE-29D1C17ED610}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70CECD02-A2F3-45A0-B5AE-29D1C17ED610}.Release|Any CPU.Build.0 = Release|Any CPU
+		{887CD0EE-7963-4339-B354-B78021606006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{887CD0EE-7963-4339-B354-B78021606006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{887CD0EE-7963-4339-B354-B78021606006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{887CD0EE-7963-4339-B354-B78021606006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C67DFD3A-9C74-4621-9711-27C37F4FD821}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C67DFD3A-9C74-4621-9711-27C37F4FD821}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C67DFD3A-9C74-4621-9711-27C37F4FD821}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C67DFD3A-9C74-4621-9711-27C37F4FD821}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2CDB320F-CEA2-45B3-B7AA-8ED774AE2036}
+	EndGlobalSection
+EndGlobal

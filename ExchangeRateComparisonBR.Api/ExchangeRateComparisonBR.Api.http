@@ -1,0 +1,6 @@
+@ExchangeRateComparisonBR.Api_HostAddress = http://localhost:5182
+
+GET {{ExchangeRateComparisonBR.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

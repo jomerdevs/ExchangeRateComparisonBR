@@ -1,0 +1,12 @@
+services:
+  exchange-rate-comparison-br:
+    image: exchange-rate-comparison:latest
+    container_name: exchange-rate-comparison-br
+    environment:
+      - sampleApiURL=http://localhost:5010
+      - api1URL=https://mock-api1.example.com
+      - api2URL=https://mock-api2.example.com
+      - api3URL=https://mock-api3.example.com
+    ports:
+      - "8080:8080"
+    restart: always
