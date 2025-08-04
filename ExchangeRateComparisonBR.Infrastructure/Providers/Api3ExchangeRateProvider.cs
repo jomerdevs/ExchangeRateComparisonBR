@@ -44,16 +44,14 @@ namespace ExchangeRateComparisonBR.Infrastructure.Providers
             _logger.LogInformation("Sending request to API3: {RequestBody}", request);
             HttpResponseMessage response = await _httpClient.PostAsync("/api3/convert", httpContent);
             if (!response.IsSuccessStatusCode) return null;
-            /*var response = await _httpClient.PostAsJsonAsync("/api3/convert", request);
-            response.EnsureSuccessStatusCode();*/
 
             var json = await response.Content.ReadAsStringAsync();
             var result = JsonSerializer.Deserialize<Api3Response>(json);
-            //var result = await response.Content.ReadFromJsonAsync<Api3Response>();
+            
             if (result?.data?.total == null)
                 return null;
 
-            var rate = Math.Round(result.data.total.Value / amount, 2);
+            var rate = result.data.total.Value / amount;
 
             return new ExchangeResult
             {

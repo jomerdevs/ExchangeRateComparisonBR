@@ -52,7 +52,7 @@ namespace ExchangeRateComparisonBR.Infrastructure.Providers
             if (resultElement == null) return null;
             var valueToParse = resultElement?.Value;
             decimal converted = decimal.Parse(valueToParse, CultureInfo.InvariantCulture);
-            var rate = Math.Round(converted / amount, 2);
+            var rate = converted / amount;
 
             return new ExchangeResult
             {
